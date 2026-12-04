@@ -1,80 +1,80 @@
-format,player,first_selected,last_selected,matches_in_tenure,played,pick_rate,flips,flip_rate,avg_streak,longest_streak,times_dropped_from_xi,back_next_match,comeback_rate,series_in_tenure,series_selected,squad_flips,squad_recalls,squad_churn,group
-ODI,Anshul Kamboj,2026-10-03,2026-11-10,4,3,0.75,1,0.333,3,3,1,0,,2,2,0,0,0.0,Too few matches
-ODI,Arshdeep Singh,2024-08-02,2026-11-15,34,16,0.471,14,0.424,2,3,7,2,0.29,11,10,2,1,0.2,Rotated
-ODI,Auqib Nabi,2026-09-27,2026-11-15,8,5,0.625,5,0.714,1.7,2,2,2,1.0,2,2,0,0,0.0,Rotated
-ODI,Axar Patel,2024-08-02,2026-11-15,34,21,0.618,6,0.182,5.2,14,3,1,0.33,10,6,4,2,0.444,Core regular
-ODI,Ayush Badoni,2026-01-14,2026-01-18,2,0,0.0,0,0.0,0,0,0,0,,1,1,0,0,0,Too few matches
-ODI,Dhruv Jurel,2025-10-19,2026-10-03,18,0,0.0,0,0.0,0,0,0,0,,6,4,2,1,0.4,Fringe
-ODI,Gurnoor Brar,2026-06-13,2026-11-15,14,12,0.857,3,0.231,6,11,2,1,1.0,5,5,0,0,0.0,Rotated
-ODI,Hardik Pandya,2025-02-06,2026-06-20,20,8,0.4,1,0.053,8,8,1,0,0.0,6,3,2,1,0.4,Steady backup
-ODI,Harsh Dubey,2026-06-13,2026-07-19,6,2,0.333,3,0.6,1,1,2,1,0.5,2,2,0,0,0.0,Too few matches
-ODI,Harshit Rana,2024-08-02,2026-06-20,23,14,0.609,4,0.182,7,9,2,0,0.0,8,8,0,0,0.0,Core regular
-ODI,Ishan Kishan,2026-06-13,2026-11-15,14,7,0.5,4,0.308,2.3,3,2,1,0.5,5,4,2,1,0.5,Rotated
-ODI,Jasprit Bumrah,2026-07-14,2026-07-19,3,2,0.667,1,0.5,2,2,1,0,,10,4,4,2,0.444,Too few matches
-ODI,KL Rahul,2024-08-02,2026-11-10,32,28,0.875,7,0.226,7,19,4,3,1.0,11,11,0,0,0.0,Rotated
-ODI,Khaleel Ahmed,2024-08-02,2024-08-07,3,0,0.0,0,0.0,0,0,0,0,,1,1,0,0,0,Too few matches
-ODI,Kuldeep Yadav,2024-08-02,2026-11-15,34,22,0.647,11,0.333,3.7,7,6,2,0.4,11,11,0,0,0.0,Rotated
-ODI,Kumar Kushagra,2026-11-13,2026-11-15,2,0,0.0,0,0.0,0,0,0,0,,1,1,0,0,0,Too few matches
-ODI,Mohammed Shami,2025-02-06,2025-03-09,8,7,0.875,2,0.286,3.5,5,1,1,1.0,2,2,0,0,0.0,Rotated
-ODI,Mohammed Siraj,2024-08-02,2026-11-15,34,11,0.324,8,0.242,2.2,3,4,0,0.0,11,6,6,3,0.6,Fringe
-ODI,Naman Dhir,2026-09-27,2026-11-15,8,7,0.875,2,0.286,3.5,5,1,1,1.0,2,2,0,0,0.0,Rotated
-ODI,Nitish Kumar Reddy,2025-10-19,2026-11-04,19,8,0.421,9,0.5,1.6,3,5,2,0.5,8,8,0,0,0.0,Rotated
-ODI,Prasidh Krishna,2025-10-19,2026-09-30,17,13,0.765,5,0.312,4.3,6,2,2,1.0,7,7,0,0,0.0,Rotated
-ODI,Prince Yadav,2026-06-13,2026-07-19,6,3,0.5,3,0.6,1.5,2,1,0,0.0,2,2,0,0,0.0,Too few matches
-ODI,Ravindra Jadeja,2025-02-06,2026-10-03,26,15,0.577,7,0.28,3.8,6,4,1,0.33,10,6,6,3,0.667,Rotated
-ODI,Rishabh Pant,2024-08-02,2025-12-06,17,1,0.059,2,0.125,1,1,1,0,0.0,6,5,2,1,0.4,Fringe
-ODI,Riyan Parag,2024-08-02,2024-08-07,3,1,0.333,1,0.5,1,1,0,0,,1,1,0,0,0,Too few matches
-ODI,Rohit Sharma,2024-08-02,2026-11-15,34,33,0.971,2,0.061,16.5,31,1,1,1.0,11,11,0,0,0.0,Core regular
-ODI,Ruturaj Gaikwad,2025-11-30,2026-11-15,20,8,0.4,4,0.211,2.7,3,2,0,0.0,7,4,2,1,0.333,Rotated
-ODI,Shivam Dube,2024-08-02,2026-07-19,26,5,0.192,3,0.12,2.5,3,2,0,0.0,8,2,2,1,0.286,Fringe
-ODI,Shreyas Iyer,2024-08-02,2026-11-15,34,27,0.794,6,0.182,6.8,14,3,1,0.33,11,9,4,2,0.4,Core regular
-ODI,Shubman Gill,2024-08-02,2026-11-10,32,28,0.875,3,0.097,14,14,2,0,0.0,11,10,2,1,0.2,Core regular
-ODI,Tilak Varma,2025-11-30,2026-11-15,20,1,0.05,2,0.105,1,1,1,0,0.0,6,2,2,1,0.4,Fringe
-ODI,Varun Chakravarthy,2025-02-06,2025-03-09,8,4,0.5,3,0.429,2,3,1,0,0.0,2,2,0,0,0.0,Rotated
-ODI,Virat Kohli,2024-08-02,2026-11-15,34,29,0.853,6,0.182,7.2,16,3,2,0.67,11,11,0,0,0.0,Core regular
-ODI,Washington Sundar,2024-08-02,2026-07-16,25,15,0.6,8,0.333,3,5,4,1,0.25,11,9,2,1,0.2,Rotated
-ODI,Yash Thakur,2026-11-13,2026-11-15,2,1,0.5,1,1.0,1,1,0,0,,1,1,0,0,0,Too few matches
-ODI,Yashasvi Jaiswal,2025-02-06,2026-10-03,26,6,0.231,5,0.2,2,3,3,0,0.0,8,7,2,1,0.286,Fringe
-T20I,Abhishek Sharma,2024-10-06,2026-11-01,70,67,0.957,6,0.087,16.8,27,3,3,1.0,17,17,0,0,0.0,Core regular
-T20I,Arshdeep Singh,2024-07-27,2026-11-01,73,52,0.712,24,0.333,4,13,12,7,0.58,18,17,2,1,0.118,Rotated
-T20I,Ashok Sharma,2026-07-23,2026-07-26,3,2,0.667,2,1.0,1,1,1,1,1.0,1,1,0,0,0,Too few matches
-T20I,Avesh Khan,2024-11-08,2024-11-15,4,2,0.5,1,0.333,2,2,1,0,0.0,1,1,0,0,0,Too few matches
-T20I,Axar Patel,2024-07-27,2026-11-01,73,56,0.767,13,0.181,8,23,7,1,0.17,18,16,4,2,0.235,Core regular
-T20I,Bhuvneshwar Kumar,2026-10-17,2026-11-01,6,5,0.833,2,0.4,2.5,4,1,1,1.0,2,2,0,0,0.0,Too few matches
-T20I,Dhruv Jurel,2025-01-22,2025-02-02,5,2,0.4,2,0.5,2,2,1,0,0.0,1,1,0,0,0,Too few matches
-T20I,Hardik Pandya,2024-07-27,2026-03-08,46,38,0.826,6,0.133,9.5,18,3,2,0.67,9,8,2,1,0.25,Core regular
-T20I,Harsh Dubey,2026-07-23,2026-07-26,3,0,0.0,0,0.0,0,0,0,0,,1,1,0,0,0,Too few matches
-T20I,Harshit Rana,2024-10-06,2026-10-03,60,14,0.233,14,0.237,2,5,7,1,0.14,14,12,4,2,0.308,Fringe
-T20I,Ishan Kishan,2026-01-21,2026-11-01,41,37,0.902,6,0.15,9.2,24,3,2,0.67,11,11,0,0,0.0,Core regular
-T20I,Jasprit Bumrah,2025-09-10,2026-10-03,48,30,0.625,14,0.298,3.8,8,7,4,0.57,11,8,2,1,0.2,Rotated
-T20I,Jitesh Sharma,2024-10-06,2025-12-19,29,7,0.241,3,0.107,3.5,6,1,1,1.0,6,5,2,1,0.4,Fringe
-T20I,Khaleel Ahmed,2024-07-27,2024-07-30,3,1,0.333,1,0.5,1,1,0,0,,1,1,0,0,0,Too few matches
-T20I,Kuldeep Yadav,2025-09-10,2026-11-01,58,16,0.276,9,0.158,3.2,9,5,0,0.0,13,7,2,1,0.167,Fringe
-T20I,Mayank Yadav,2024-10-06,2026-11-01,70,12,0.171,9,0.13,2.4,4,5,1,0.25,16,4,4,2,0.267,Fringe
-T20I,Mohammed Shami,2025-01-22,2025-02-02,5,2,0.4,3,0.75,1,1,1,1,1.0,1,1,0,0,0,Too few matches
-T20I,Mohammed Siraj,2024-07-27,2026-10-03,63,4,0.063,3,0.048,2,3,2,0,0.0,18,7,6,3,0.353,Fringe
-T20I,Naman Dhir,2026-10-06,2026-11-01,10,10,1.0,0,0.0,10,10,0,0,,3,3,0,0,0.0,Core regular
-T20I,Nitish Kumar Reddy,2024-10-06,2026-11-01,70,14,0.2,8,0.116,2.8,5,4,1,0.25,16,10,8,4,0.533,Fringe
-T20I,Prabhsimran Singh,2026-07-23,2026-07-26,3,0,0.0,0,0.0,0,0,0,0,,7,2,2,1,0.333,Too few matches
-T20I,Prasidh Krishna,2026-06-26,2026-07-11,7,3,0.429,2,0.333,1.5,2,1,0,0.0,2,2,0,0,0.0,Too few matches
-T20I,Prince Yadav,2026-06-26,2026-11-01,27,13,0.481,7,0.269,3.2,5,3,1,0.33,9,6,2,1,0.25,Rotated
-T20I,Ramandeep Singh,2024-11-08,2025-02-02,9,2,0.222,2,0.25,2,2,1,0,0.0,2,2,0,0,0.0,Fringe
-T20I,Ravi Bishnoi,2024-07-27,2026-10-17,68,25,0.368,13,0.194,3.6,10,7,2,0.29,16,12,4,2,0.267,Steady backup
-T20I,Rinku Singh,2024-07-27,2026-07-26,56,28,0.5,10,0.182,4.7,11,5,0,0.0,12,9,4,2,0.364,Steady backup
-T20I,Rishabh Pant,2024-07-27,2024-07-30,3,2,0.667,1,0.5,2,2,1,0,,1,1,0,0,0,Too few matches
-T20I,Riyan Parag,2024-07-27,2024-10-12,6,6,1.0,0,0.0,6,6,0,0,,2,2,0,0,0.0,Too few matches
-T20I,Sanju Samson,2024-07-27,2026-11-01,73,54,0.74,13,0.181,7.7,23,6,2,0.33,17,16,2,1,0.125,Core regular
-T20I,Shahbaz Ahmed,2025-12-17,2025-12-19,2,0,0.0,0,0.0,0,0,0,0,,12,2,2,1,0.182,Too few matches
-T20I,Shivam Dube,2024-07-27,2026-11-01,73,50,0.685,14,0.194,7.1,24,7,4,0.57,18,17,2,1,0.118,Core regular
-T20I,Shreyas Iyer,2026-01-21,2026-11-01,41,26,0.634,3,0.075,13,14,1,1,1.0,11,10,2,1,0.2,Core regular
-T20I,Shubman Gill,2024-07-27,2025-12-17,31,17,0.548,5,0.167,5.7,15,3,1,0.5,7,4,2,1,0.333,Steady backup
-T20I,Suryakumar Yadav,2024-07-27,2026-03-08,46,45,0.978,2,0.044,22.5,30,1,1,1.0,9,9,0,0,0.0,Core regular
-T20I,Suryansh Shedge,2026-06-26,2026-07-26,10,3,0.3,5,0.556,1,1,2,0,0.0,3,3,0,0,0.0,Fringe
-T20I,Tilak Varma,2024-10-06,2026-11-01,70,59,0.843,9,0.13,11.8,23,4,3,0.75,17,17,0,0,0.0,Core regular
-T20I,Vaibhav Sooryavanshi,2026-06-26,2026-11-01,27,10,0.37,8,0.308,2.5,3,4,1,0.25,9,9,0,0,0.0,Rotated
-T20I,Varun Chakravarthy,2024-10-06,2026-11-01,70,44,0.629,12,0.174,6.3,14,6,2,0.33,17,16,2,1,0.125,Core regular
-T20I,Vijaykumar Vyshak,2024-11-08,2024-11-15,4,0,0.0,0,0.0,0,0,0,0,,1,1,0,0,0,Too few matches
-T20I,Washington Sundar,2024-07-27,2026-10-03,63,17,0.27,17,0.274,1.9,4,8,1,0.12,16,13,6,3,0.4,Fringe
-T20I,Yash Dayal,2024-11-08,2024-11-15,4,0,0.0,0,0.0,0,0,0,0,,1,1,0,0,0,Too few matches
-T20I,Yash Thakur,2026-07-23,2026-10-03,10,4,0.4,4,0.444,2,2,2,0,0.0,4,4,0,0,0.0,Rotated
-T20I,Yashasvi Jaiswal,2024-07-27,2024-07-30,3,3,1.0,0,0.0,3,3,0,0,,1,1,0,0,0,Too few matches
+format,player,first_squad_series,first_squad_date,first_selected,last_selected,in_recent_squads,matches_in_tenure,played,pick_rate,flips,flip_rate,avg_streak,longest_streak,times_dropped_from_xi,back_next_match,comeback_rate,series_in_tenure,series_selected,squad_flips,squad_recalls,squad_churn,group
+ODI,Anshul Kamboj,West Indies in India 2026,2026-09-27,2026-10-03,2026-11-10,yes,6,3,0.5,1,0.2,3,3,1,0,0.0,3,2,1,0,0.5,Newcomer
+ODI,Arshdeep Singh,SL tour 2024,2024-08-02,2024-08-02,2026-11-15,yes,34,16,0.471,14,0.424,2,3,7,2,0.29,11,10,2,1,0.2,Rotated
+ODI,Auqib Nabi,West Indies in India 2026,2026-09-27,2026-09-27,2026-11-15,yes,8,5,0.625,5,0.714,1.7,2,2,2,1.0,3,2,1,0,0.5,Newcomer
+ODI,Axar Patel,SL tour 2024,2024-08-02,2024-08-02,2026-11-15,yes,34,21,0.618,6,0.182,5.2,14,3,1,0.33,11,6,5,2,0.5,Core regular
+ODI,Ayush Badoni,New Zealand in India 2026,2026-01-11,2026-01-14,2026-01-18,no,16,0,0.0,0,0.0,0,0,0,0,,6,1,1,0,0.2,Not in recent squads
+ODI,Dhruv Jurel,India in Australia 2025,2025-10-19,2025-10-19,2026-10-03,no,23,0,0.0,0,0.0,0,0,0,0,,8,4,3,1,0.429,Not in recent squads
+ODI,Gurnoor Brar,Afghanistan in India 2026,2026-06-13,2026-06-13,2026-11-15,yes,14,12,0.857,3,0.231,6,11,2,1,1.0,5,5,0,0,0.0,Newcomer
+ODI,Hardik Pandya,England in India 2025,2025-02-06,2025-02-06,2026-06-20,no,31,8,0.258,1,0.033,8,8,1,0,0.0,10,3,3,1,0.333,Not in recent squads
+ODI,Harsh Dubey,Afghanistan in India 2026,2026-06-13,2026-06-13,2026-07-19,no,14,2,0.143,3,0.231,1,1,2,1,0.5,5,2,1,0,0.25,Not in recent squads
+ODI,Harshit Rana,SL tour 2024,2024-08-02,2024-08-02,2026-06-20,no,34,14,0.412,4,0.121,7,9,2,0,0.0,11,8,1,0,0.1,Not in recent squads
+ODI,Ishan Kishan,Afghanistan in India 2026,2026-06-13,2026-06-13,2026-11-15,yes,14,7,0.5,4,0.308,2.3,3,2,1,0.5,5,4,2,1,0.5,Newcomer
+ODI,Jasprit Bumrah,England in India 2025,2025-02-06,2026-07-14,2026-07-19,yes,11,2,0.182,1,0.1,2,2,1,0,0.0,10,4,4,2,0.444,Too few matches
+ODI,KL Rahul,SL tour 2024,2024-08-02,2024-08-02,2026-11-10,yes,34,28,0.824,7,0.212,7,19,4,3,0.75,11,11,0,0,0.0,Rotated
+ODI,Khaleel Ahmed,SL tour 2024,2024-08-02,2024-08-02,2024-08-07,no,34,0,0.0,0,0.0,0,0,0,0,,11,1,1,0,0.1,Not in recent squads
+ODI,Kuldeep Yadav,SL tour 2024,2024-08-02,2024-08-02,2026-11-15,yes,34,22,0.647,11,0.333,3.7,7,6,2,0.4,11,11,0,0,0.0,Rotated
+ODI,Kumar Kushagra,India in New Zealand 2026,2026-11-04,2026-11-13,2026-11-15,yes,2,0,0.0,0,0.0,0,0,0,0,,2,1,1,0,1.0,Newcomer
+ODI,Mohammed Shami,England in India 2025,2025-02-06,2025-02-06,2025-03-09,no,31,7,0.226,3,0.1,3.5,5,2,1,0.5,10,2,1,0,0.111,Not in recent squads
+ODI,Mohammed Siraj,SL tour 2024,2024-08-02,2024-08-02,2026-11-15,yes,34,11,0.324,8,0.242,2.2,3,4,0,0.0,11,6,6,3,0.6,Fringe
+ODI,Naman Dhir,West Indies in India 2026,2026-09-27,2026-09-27,2026-11-15,yes,8,7,0.875,2,0.286,3.5,5,1,1,1.0,3,2,1,0,0.5,Newcomer
+ODI,Nitish Kumar Reddy,India in Australia 2025,2025-10-19,2025-10-19,2026-11-04,yes,23,8,0.348,9,0.409,1.6,3,5,2,0.4,8,8,0,0,0.0,Fringe
+ODI,Prasidh Krishna,India in Australia 2025,2025-10-19,2025-10-19,2026-09-30,yes,23,13,0.565,6,0.273,4.3,6,3,2,0.67,8,7,1,0,0.143,Rotated
+ODI,Prince Yadav,Afghanistan in India 2026,2026-06-13,2026-06-13,2026-07-19,no,14,3,0.214,4,0.308,1.5,2,2,0,0.0,5,2,1,0,0.25,Not in recent squads
+ODI,Ravindra Jadeja,England in India 2025,2025-02-06,2025-02-06,2026-10-03,yes,31,15,0.484,7,0.233,3.8,6,4,1,0.25,10,6,6,3,0.667,Rotated
+ODI,Rishabh Pant,SL tour 2024,2024-08-02,2024-08-02,2025-12-06,no,34,1,0.029,2,0.061,1,1,1,0,0.0,11,5,3,1,0.3,Not in recent squads
+ODI,Riyan Parag,SL tour 2024,2024-08-02,2024-08-02,2024-08-07,no,34,1,0.029,2,0.061,1,1,1,0,0.0,11,1,1,0,0.1,Not in recent squads
+ODI,Rohit Sharma,SL tour 2024,2024-08-02,2024-08-02,2026-11-15,yes,34,33,0.971,2,0.061,16.5,31,1,1,1.0,11,11,0,0,0.0,Core regular
+ODI,Ruturaj Gaikwad,South Africa in India 2025,2025-11-30,2025-11-30,2026-11-15,yes,20,8,0.4,4,0.211,2.7,3,2,0,0.0,7,4,2,1,0.333,Rotated
+ODI,Shivam Dube,SL tour 2024,2024-08-02,2024-08-02,2026-07-19,no,34,5,0.147,3,0.091,2.5,3,2,0,0.0,11,2,3,1,0.3,Not in recent squads
+ODI,Shreyas Iyer,SL tour 2024,2024-08-02,2024-08-02,2026-11-15,yes,34,27,0.794,6,0.182,6.8,14,3,1,0.33,11,9,4,2,0.4,Core regular
+ODI,Shubman Gill,SL tour 2024,2024-08-02,2024-08-02,2026-11-10,yes,34,28,0.824,3,0.091,14,14,2,0,0.0,11,10,2,1,0.2,Core regular
+ODI,Tilak Varma,South Africa in India 2025,2025-11-30,2025-11-30,2026-11-15,yes,20,1,0.05,2,0.105,1,1,1,0,0.0,7,2,3,1,0.5,Fringe
+ODI,Varun Chakravarthy,England in India 2025,2025-02-06,2025-02-06,2025-03-09,no,31,4,0.129,4,0.133,2,3,2,0,0.0,10,2,1,0,0.111,Not in recent squads
+ODI,Virat Kohli,SL tour 2024,2024-08-02,2024-08-02,2026-11-15,yes,34,29,0.853,6,0.182,7.2,16,3,2,0.67,11,11,0,0,0.0,Core regular
+ODI,Washington Sundar,SL tour 2024,2024-08-02,2024-08-02,2026-07-16,yes,34,15,0.441,9,0.273,3,5,5,1,0.2,11,9,2,1,0.2,Rotated
+ODI,Yash Thakur,India in New Zealand 2026,2026-11-04,2026-11-13,2026-11-15,yes,2,1,0.5,1,1.0,1,1,0,0,,2,1,1,0,1.0,Newcomer
+ODI,Yashasvi Jaiswal,England in India 2025,2025-02-06,2025-02-06,2026-10-03,no,31,6,0.194,5,0.167,2,3,3,0,0.0,10,7,3,1,0.333,Not in recent squads
+T20I,Abhishek Sharma,Bangladesh in India 2024,2024-10-06,2024-10-06,2026-11-01,yes,70,67,0.957,6,0.087,16.8,27,3,3,1.0,17,17,0,0,0.0,Core regular
+T20I,Arshdeep Singh,SL tour 2024,2024-07-27,2024-07-27,2026-11-01,yes,73,52,0.712,24,0.333,4,13,12,7,0.58,18,17,2,1,0.118,Rotated
+T20I,Ashok Sharma,India in Zimbabwe 2026,2026-07-23,2026-07-23,2026-07-26,no,20,2,0.1,3,0.158,1,1,2,1,0.5,7,1,1,0,0.167,Not in recent squads
+T20I,Avesh Khan,India in South Africa 2024,2024-11-08,2024-11-08,2024-11-15,no,67,2,0.03,1,0.015,2,2,1,0,0.0,16,1,1,0,0.067,Not in recent squads
+T20I,Axar Patel,SL tour 2024,2024-07-27,2024-07-27,2026-11-01,yes,73,56,0.767,13,0.181,8,23,7,1,0.17,18,16,4,2,0.235,Core regular
+T20I,Bhuvneshwar Kumar,West Indies in India 2026,2026-10-06,2026-10-17,2026-11-01,yes,6,5,0.833,2,0.4,2.5,4,1,1,1.0,3,2,1,0,0.5,Newcomer
+T20I,Dhruv Jurel,England in India 2025,2025-01-22,2025-01-22,2025-02-02,no,63,2,0.032,2,0.032,2,2,1,0,0.0,15,1,1,0,0.071,Not in recent squads
+T20I,Hardik Pandya,SL tour 2024,2024-07-27,2024-07-27,2026-03-08,no,73,38,0.521,7,0.097,9.5,18,4,2,0.5,18,8,3,1,0.176,Not in recent squads
+T20I,Harsh Dubey,India in Zimbabwe 2026,2026-07-23,2026-07-23,2026-07-26,no,20,0,0.0,0,0.0,0,0,0,0,,7,1,1,0,0.167,Not in recent squads
+T20I,Harshit Rana,Bangladesh in India 2024,2024-10-06,2024-10-06,2026-10-03,no,70,14,0.2,14,0.203,2,5,7,1,0.14,17,12,5,2,0.312,Not in recent squads
+T20I,Ishan Kishan,New Zealand in India 2026,2026-01-21,2026-01-21,2026-11-01,yes,41,37,0.902,6,0.15,9.2,24,3,2,0.67,11,11,0,0,0.0,Core regular
+T20I,Jasprit Bumrah,Asia Cup 2025,2025-09-10,2025-09-10,2026-10-03,no,58,30,0.517,15,0.263,3.8,8,8,4,0.5,14,8,3,1,0.231,Not in recent squads
+T20I,Jitesh Sharma,Bangladesh in India 2024,2024-10-06,2024-10-06,2025-12-19,no,70,7,0.1,4,0.058,3.5,6,2,1,0.5,17,5,3,1,0.188,Not in recent squads
+T20I,Khaleel Ahmed,SL tour 2024,2024-07-27,2024-07-27,2024-07-30,no,73,1,0.014,2,0.028,1,1,1,0,0.0,18,1,1,0,0.059,Not in recent squads
+T20I,Kuldeep Yadav,Asia Cup 2025,2025-09-10,2025-09-10,2026-11-01,yes,58,16,0.276,9,0.158,3.2,9,5,0,0.0,14,7,3,1,0.231,Fringe
+T20I,Mayank Yadav,Bangladesh in India 2024,2024-10-06,2024-10-06,2026-11-01,yes,70,12,0.171,9,0.13,2.4,4,5,1,0.25,17,4,5,2,0.312,Fringe
+T20I,Mohammed Shami,England in India 2025,2025-01-22,2025-01-22,2025-02-02,no,63,2,0.032,4,0.065,1,1,2,1,0.5,15,1,1,0,0.071,Not in recent squads
+T20I,Mohammed Siraj,SL tour 2024,2024-07-27,2024-07-27,2026-10-03,yes,73,4,0.055,3,0.042,2,3,2,0,0.0,18,7,6,3,0.353,Fringe
+T20I,Naman Dhir,West Indies in India 2026,2026-10-06,2026-10-06,2026-11-01,yes,10,10,1.0,0,0.0,10,10,0,0,,3,3,0,0,0.0,Newcomer
+T20I,Nitish Kumar Reddy,Bangladesh in India 2024,2024-10-06,2024-10-06,2026-11-01,yes,70,14,0.2,8,0.116,2.8,5,4,1,0.25,17,10,9,4,0.562,Fringe
+T20I,Prabhsimran Singh,India in Zimbabwe 2026,2026-07-23,2026-07-23,2026-07-26,yes,20,0,0.0,0,0.0,0,0,0,0,,7,2,2,1,0.333,Fringe
+T20I,Prasidh Krishna,India in Ireland 2026,2026-06-26,2026-06-26,2026-07-11,no,27,3,0.111,3,0.115,1.5,2,2,0,0.0,9,2,1,0,0.125,Not in recent squads
+T20I,Prince Yadav,India in Ireland 2026,2026-06-26,2026-06-26,2026-11-01,yes,27,13,0.481,7,0.269,3.2,5,3,1,0.33,9,6,2,1,0.25,Rotated
+T20I,Ramandeep Singh,India in South Africa 2024,2024-11-08,2024-11-08,2025-02-02,no,67,2,0.03,2,0.03,2,2,1,0,0.0,16,2,1,0,0.067,Not in recent squads
+T20I,Ravi Bishnoi,SL tour 2024,2024-07-27,2024-07-27,2026-10-17,no,73,25,0.342,13,0.181,3.6,10,7,2,0.29,18,12,5,2,0.294,Not in recent squads
+T20I,Rinku Singh,SL tour 2024,2024-07-27,2024-07-27,2026-07-26,no,73,28,0.384,11,0.153,4.7,11,6,0,0.0,18,9,5,2,0.294,Not in recent squads
+T20I,Rishabh Pant,SL tour 2024,2024-07-27,2024-07-27,2024-07-30,no,73,2,0.027,1,0.014,2,2,1,0,0.0,18,1,1,0,0.059,Not in recent squads
+T20I,Riyan Parag,SL tour 2024,2024-07-27,2024-07-27,2024-10-12,no,73,6,0.082,1,0.014,6,6,1,0,0.0,18,2,1,0,0.059,Not in recent squads
+T20I,Sanju Samson,SL tour 2024,2024-07-27,2024-07-27,2026-11-01,yes,73,54,0.74,13,0.181,7.7,23,6,2,0.33,18,16,3,1,0.176,Core regular
+T20I,Shahbaz Ahmed,South Africa in India 2025,2025-12-09,2025-12-17,2025-12-19,yes,43,0,0.0,0,0.0,0,0,0,0,,12,2,2,1,0.182,Fringe
+T20I,Shivam Dube,SL tour 2024,2024-07-27,2024-07-27,2026-11-01,yes,73,50,0.685,14,0.194,7.1,24,7,4,0.57,18,17,2,1,0.118,Core regular
+T20I,Shreyas Iyer,New Zealand in India 2026,2026-01-21,2026-01-21,2026-11-01,yes,41,26,0.634,3,0.075,13,14,1,1,1.0,11,10,2,1,0.2,Core regular
+T20I,Shubman Gill,SL tour 2024,2024-07-27,2024-07-27,2025-12-17,no,73,17,0.233,5,0.069,5.7,15,3,1,0.33,18,4,3,1,0.176,Not in recent squads
+T20I,Suryakumar Yadav,SL tour 2024,2024-07-27,2024-07-27,2026-03-08,no,73,45,0.616,3,0.042,22.5,30,2,1,0.5,18,9,1,0,0.059,Not in recent squads
+T20I,Suryansh Shedge,India in Ireland 2026,2026-06-26,2026-06-26,2026-07-26,no,27,3,0.111,6,0.231,1,1,3,0,0.0,9,3,1,0,0.125,Not in recent squads
+T20I,Tilak Varma,Bangladesh in India 2024,2024-10-06,2024-10-06,2026-11-01,yes,70,59,0.843,9,0.13,11.8,23,4,3,0.75,17,17,0,0,0.0,Core regular
+T20I,Vaibhav Sooryavanshi,India in Ireland 2026,2026-06-26,2026-06-26,2026-11-01,yes,27,10,0.37,8,0.308,2.5,3,4,1,0.25,9,9,0,0,0.0,Rotated
+T20I,Varun Chakravarthy,Bangladesh in India 2024,2024-10-06,2024-10-06,2026-11-01,yes,70,44,0.629,12,0.174,6.3,14,6,2,0.33,17,16,2,1,0.125,Core regular
+T20I,Vijaykumar Vyshak,India in South Africa 2024,2024-11-08,2024-11-08,2024-11-15,no,67,0,0.0,0,0.0,0,0,0,0,,16,1,1,0,0.067,Not in recent squads
+T20I,Washington Sundar,SL tour 2024,2024-07-27,2024-07-27,2026-10-03,no,73,17,0.233,18,0.25,1.9,4,9,1,0.11,18,13,7,3,0.412,Not in recent squads
+T20I,Yash Dayal,India in South Africa 2024,2024-11-08,2024-11-08,2024-11-15,no,67,0,0.0,0,0.0,0,0,0,0,,16,1,1,0,0.067,Not in recent squads
+T20I,Yash Thakur,India in Zimbabwe 2026,2026-07-23,2026-07-23,2026-10-03,no,20,4,0.2,4,0.211,2,2,2,0,0.0,7,4,1,0,0.167,Not in recent squads
+T20I,Yashasvi Jaiswal,SL tour 2024,2024-07-27,2024-07-27,2024-07-30,no,73,3,0.041,1,0.014,3,3,1,0,0.0,18,1,1,0,0.059,Not in recent squads
